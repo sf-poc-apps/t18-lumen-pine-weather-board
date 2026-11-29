@@ -1,0 +1,38 @@
+{
+  "generalSituation": "",
+  "tcInfo": "",
+  "fireDangerWarning": "",
+  "specialWarmingTips": "",
+  "updateTime": "2026-11-29T09:30:00+08:00",
+  "temperature": {
+    "place": "Hong Kong Observatory",
+    "value": 24.3,
+    "unit": "C",
+    "recordTime": "2026-11-29T10:00:00+08:00",
+    "data": [
+      { "place": "Hong Kong Observatory", "value": 24.3, "unit": "C" },
+      { "place": "King's Park", "value": 24.1, "unit": "C" },
+      { "place": "Wong Chuk Hang", "value": 23.8, "unit": "C" },
+      { "place": "Ta Kwu Ling", "value": 22.7, "unit": "C" },
+      { "place": "Lau Fau Shan", "value": 23.2, "unit": "C" },
+      { "place": "Tai Po", "value": 23.5, "unit": "C" },
+      { "place": "Sha Tin", "value": 24.0, "unit": "C" },
+      { "place": "Tuen Mun", "value": 23.9, "unit": "C" },
+      { "place": "Tseung Kwan O", "value": 24.2, "unit": "C" },
+      { "place": "Sai Kung", "value": 23.6, "unit": "C" },
+      { "place": "Chek Lap Kok", "value": 24.8, "unit": "C" },
+      { "place": "Tsing Yi", "value": 24.4, "unit": "C" },
+      { "place": "Shek Kong", "value": 23.0, "unit": "C" },
+      { "place": "Tsim Bei Tsui", "value": 23.4, "unit": "C" },
+      { "place": "Kai Tak Runway Park", "value": 24.5, "unit": "C" },
+      { "place": "Wetland Park", "value": 23.1, "unit": "C" }
+    ]
+  },
+  "humidity": {
+    "unit": "percent",
+    "recordTime": "2026-11-29T10:00:00+08:00",
+    "data": [
+      { "value": 78, "place": "Hong Kong Observatory" }
+    ]
+  }
+}

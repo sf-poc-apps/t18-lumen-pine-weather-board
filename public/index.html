@@ -3,16 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Starter page</title>
+  <title>Lumen &amp; Pine Weather Board</title>
   <link rel="stylesheet" href="/styles.css">
   <script src="/sf-config.js"></script>
   <script src="/sf-banner.js"></script>
 </head>
 <body>
   <main class="container">
-    <h1>Starter page</h1>
-    <p>This is the static site template. The builder replaces this content with the planned site.</p>
+    <h1>Lumen &amp; Pine Weather Board</h1>
+    <p class="intro">Current temperature readings from Hong Kong weather stations, plus the Hong Kong humidity and the time the readings were taken. A quick glance for the Lumen &amp; Pine Co. candle shop floor.</p>
+    <p id="status" class="status" aria-live="polite">Loading&hellip;</p>
+    <p id="error" class="error" role="alert" hidden>Weather data is unavailable right now. Please try again later.</p>
+    <section id="summary" class="summary" hidden aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Hong Kong right now</h2>
+      <p><span class="label">Relative humidity:</span> <span id="humidity"></span></p>
+      <p><span class="label">Observed at:</span> <span id="observed-at"></span></p>
+    </section>
+    <section id="stations" class="stations" hidden aria-labelledby="stations-heading">
+      <h2 id="stations-heading">Temperatures by weather station</h2>
+      <table>
+        <thead>
+          <tr><th scope="col">Weather station</th><th scope="col">Temperature</th></tr>
+        </thead>
+        <tbody id="station-rows"></tbody>
+      </table>
+    </section>
   </main>
-  <script src="/app.js"></script>
+  <script src="/app.js" defer></script>
 </body>
 </html>
